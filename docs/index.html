@@ -42,15 +42,16 @@ footer{text-align:center;color:var(--m);padding:2rem 0 3rem;border-top:1px solid
 </style>
 </head>
 <body>
-<nav><a href="#distros">Distros</a><a href="#features">Features</a><a href="#start">Quick start</a><a href="#controls">Controls</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
+<nav><a href="#shots">Screenshots</a><a href="#distros">Distros</a><a href="#features">Features</a><a href="#start">Quick start</a><a href="#controls">Controls</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
 <main>
 <header>
 <h1>Anux</h1>
 <p><strong>Any Linux, any version,</strong> on your Android phone. No root required.</p>
 <a class="btn main" href="https://github.com/sula854746/Anux/releases/download/v1.0/Anux-1.0.apk">⬇ Download APK v1.0</a>
 <a class="btn" href="https://github.com/sula854746/Anux">Source code</a>
-<div class="term"><b>● ● ● anux (demo animation)</b><pre id="out"></pre></div>
 </header>
+
+<section id="shots"><h2><span>&gt;_</span> Screenshots</h2><div class="grid"><figure class="card"><img src="boot-menu.jpg" alt="Arch Linux 32 boot menu" style="width:100%;border-radius:8px" onerror="this.closest('section').hidden=true"><figcaption style="text-align:center;margin-top:.6rem">Arch Linux 32 boot menu</figcaption></figure><figure class="card"><img src="booting.jpg" alt="Arch Linux 32 running" style="width:100%;border-radius:8px" onerror="this.closest('section').hidden=true"><figcaption style="text-align:center;margin-top:.6rem">Arch Linux 32 running</figcaption></figure></div></section>
 
 <section id="distros"><h2><span>&gt;_</span> Any Linux, any version</h2><p style="margin-bottom:1rem">Anux isn’t tied to one distro. Pick an ISO, old or new, and boot it.</p><div class="grid"><div class="card"><h3>Arch</h3><p>Rolling release</p></div><div class="card"><h3>Debian</h3><p>Stable and classic</p></div><div class="card"><h3>Ubuntu</h3><p>Beginner friendly</p></div><div class="card"><h3>Alpine</h3><p>Tiny and fast</p></div><div class="card"><h3>Fedora</h3><p>Fresh software</p></div><div class="card"><h3>Any other</h3><p>Bring your own Linux ISO</p></div></div></section>
 
@@ -93,11 +94,5 @@ footer{text-align:center;color:var(--m);padding:2rem 0 3rem;border-top:1px solid
 </section>
 </main>
 <footer>MIT License · Built with QEMU · <a href="https://github.com/sula854746/Anux">sula854746/Anux</a></footer>
-<script>
-const distros=[['archlinux','Arch Linux'],['debian','Debian'],['ubuntu','Ubuntu'],['alpine','Alpine'],['fedora','Fedora']];
-const out=document.getElementById('out');
-let d=0,i=0;
-(function type(){const[f,n]=distros[d];const txt=['$ anux boot '+f+'.iso','[ ok ] ISO loaded','[ ok ] RAM: 1 GB | disk: 10 GB','[ ok ] Starting QEMU...','[ ok ] Network up','','Welcome to '+n+'!','$ _'].join('\n');out.textContent=txt.slice(0,++i);if(i<txt.length)setTimeout(type,28);else setTimeout(()=>{i=0;d=(d+1)%distros.length;type()},2500)})();
-</script>
 </body>
 </html>
