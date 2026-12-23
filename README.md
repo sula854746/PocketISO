@@ -7,6 +7,12 @@ No root required.
 
 ---
 
+## Tested with
+
+Arch Linux, Debian, Ubuntu and antiX.
+
+---
+
 ## Features
 
 - Boot any Linux ISO from storage
