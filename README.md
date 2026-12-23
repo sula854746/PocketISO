@@ -72,7 +72,7 @@ Recommended for first try: **Arch Linux** (32-bit or 64-bit).
 
 ## Requirements
 
-- Android device with reasonable free RAM and storage
+- ARM64 (arm64-v8a) Android device with reasonable free RAM and storage
 - A Linux ISO file
 
 ---
