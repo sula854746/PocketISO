@@ -2,229 +2,100 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anux – Linux on Android</title>
 <meta name="description" content="Run real Linux ISOs on your Android phone with Anux. No root required.">
 <style>
-  :root {
-    --bg: #0a0f0a;
-    --panel: #121a12;
-    --card: #1a241a;
-    --olive: #6b8e23;
-    --olive-light: #8fbc3a;
-    --green: #3d8b37;
-    --green-bright: #4caf50;
-    --text: #e8f0e8;
-    --muted: #8a9a7a;
-    --border: #2a3a2a;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.65;
-    min-height: 100vh;
-  }
-  .container { max-width: 920px; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; }
-  header { text-align: center; padding: 2.5rem 0 2rem; }
-  .icon {
-    width: 96px; height: 96px;
-    border-radius: 22px;
-    margin-bottom: 1.2rem;
-    box-shadow: 0 8px 28px rgba(107,142,35,0.35);
-  }
-  .logo {
-    font-size: 2.8rem;
-    font-weight: 800;
-    letter-spacing: -1px;
-    color: var(--olive-light);
-  }
-  .tagline {
-    font-size: 1.25rem;
-    color: var(--muted);
-    margin-top: 0.5rem;
-  }
-  .hero-btn {
-    display: inline-block;
-    margin-top: 1.6rem;
-    background: linear-gradient(135deg, var(--olive), var(--green));
-    color: #0a0f0a;
-    font-weight: 700;
-    padding: 0.9rem 2rem;
-    border-radius: 12px;
-    text-decoration: none;
-    font-size: 1.05rem;
-    transition: transform 0.15s, box-shadow 0.15s;
-  }
-  .hero-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 28px rgba(107,142,35,0.45);
-  }
-  section {
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 1.6rem 1.5rem;
-    margin-bottom: 1.4rem;
-  }
-  h2 {
-    font-size: 1.2rem;
-    margin-bottom: 1rem;
-    color: var(--olive-light);
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  h2::before {
-    content: "";
-    width: 8px; height: 8px;
-    background: var(--olive);
-    border-radius: 50%;
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1rem;
-  }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.15rem;
-  }
-  .card h3 {
-    font-size: 1rem;
-    color: var(--green-bright);
-    margin-bottom: 0.35rem;
-  }
-  .card p { color: var(--muted); font-size: 0.93rem; }
-  .shots {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-  }
-  @media (max-width: 640px) {
-    .shots { grid-template-columns: 1fr; }
-    .logo { font-size: 2.3rem; }
-  }
-  .shot {
-    background: var(--card);
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid var(--border);
-  }
-  .shot img {
-    width: 100%;
-    display: block;
-    aspect-ratio: 9/16;
-    object-fit: cover;
-    object-position: top;
-  }
-  .shot figcaption {
-    padding: 0.7rem 0.9rem;
-    font-size: 0.88rem;
-    color: var(--muted);
-    text-align: center;
-  }
-  ol { padding-left: 1.3rem; }
-  li { margin-bottom: 0.55rem; }
-  strong { color: var(--olive-light); }
-  footer {
-    text-align: center;
-    color: var(--muted);
-    font-size: 0.9rem;
-    padding: 1.5rem 0 0.5rem;
-  }
-  a { color: var(--olive-light); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+:root{--bg:#070b07;--card:#111a11;--line:#263826;--g:#8fdc3c;--g2:#3fbf6a;--t:#e8f2e4;--m:#93a58b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,sans-serif;background:var(--bg) radial-gradient(var(--line) 1px,transparent 1px) 0 0/28px 28px;color:var(--t);line-height:1.6}
+a{color:var(--g);text-decoration:none}
+nav{position:sticky;top:0;z-index:2;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;padding:.7rem;background:rgba(7,11,7,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);font-size:.9rem}
+main{max-width:960px;margin:auto;padding:0 1.1rem}
+header{text-align:center;padding:4rem 0 1rem}
+h1{font-size:clamp(3.5rem,18vw,8rem);line-height:1;background:linear-gradient(90deg,var(--g),var(--g2),var(--g));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200%}}
+.btn{display:inline-block;margin:1.2rem .3rem 0;padding:.85rem 1.6rem;border-radius:12px;border:1px solid var(--g);font-weight:700}
+.btn.main{background:var(--g);color:var(--bg);box-shadow:0 0 30px rgba(143,220,60,.45)}
+.term{margin:2.5rem auto;max-width:620px;background:#000;border:1px solid var(--line);border-radius:14px;text-align:left;box-shadow:0 20px 60px rgba(63,191,106,.18)}
+.term b{display:block;padding:.5rem .9rem;border-bottom:1px solid var(--line);color:var(--m);font:.8rem monospace}
+.term pre{padding:1rem;min-height:13rem;white-space:pre-wrap;color:var(--g);font:.85rem/1.7 monospace}
+section{padding:2.5rem 0;scroll-margin-top:3rem}
+h2{font-size:1.8rem;margin-bottom:1.2rem}
+h2 span{color:var(--g);font-family:monospace}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card,details,table{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.card{padding:1.2rem;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:var(--g)}
+.card h3{color:var(--g2)}
+.card p,details p{color:var(--m)}
+.flow{display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.flow div{width:100%;max-width:420px;text-align:center}
+table{width:100%;border-collapse:collapse}
+td{padding:.7rem 1rem;border-bottom:1px solid var(--line)}
+td:first-child{color:var(--g);font-weight:700}
+details{padding:.9rem 1.1rem;margin-bottom:.6rem}
+summary{cursor:pointer;font-weight:600}
+footer{text-align:center;color:var(--m);padding:2rem 0 3rem;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <img class="icon" src="icon.png" alt="Anux icon">
-      <div class="logo">Anux</div>
-      <p class="tagline">Run real Linux on your Android phone</p>
-      <a class="hero-btn" href="https://github.com/sula854746/Anux/releases">Download APK</a>
-    </header>
+<nav><a href="#features">Features</a><a href="#start">Quick start</a><a href="#controls">Controls</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
+<main>
+<header>
+<h1>Anux</h1>
+<p>Real Linux on your Android phone. No root required.</p>
+<a class="btn main" href="https://github.com/sula854746/Anux/releases/download/v1.0/Anux-1.0.apk">⬇ Download APK v1.0</a>
+<a class="btn" href="https://github.com/sula854746/Anux">Source code</a>
+<div class="term"><b>● ● ● anux (demo animation)</b><pre id="out"></pre></div>
+</header>
 
-    <section>
-      <h2>What is Anux?</h2>
-      <p>
-        Anux is a lightweight Android app that boots full Linux ISOs
-        (Arch, Debian, Ubuntu, Alpine…) using an embedded <strong>QEMU</strong>
-        virtual machine. No root required.
-      </p>
-    </section>
+<section id="features"><h2><span>&gt;_</span> Features</h2><div class="grid">
+<div class="card"><h3>💿 Boot Linux ISOs</h3><p>Arch, Debian, Ubuntu, Alpine and more, straight from phone storage.</p></div>
+<div class="card"><h3>⚙️ Configurable</h3><p>Pick the RAM and virtual disk size.</p></div>
+<div class="card"><h3>🗄️ qcow2 disks</h3><p>Create, open and detach virtual hard disks.</p></div>
+<div class="card"><h3>💾 Save state</h3><p>Snapshot your session and restore it later.</p></div>
+<div class="card"><h3>⌨️ Keyboard and mouse</h3><p>On-screen controls for the guest system.</p></div>
+<div class="card"><h3>🌐 Networking</h3><p>Your Wi-Fi connection works inside the guest.</p></div>
+</div></section>
 
-    <section>
-      <h2>Screenshots</h2>
-      <div class="shots">
-        <figure class="shot">
-          <img src="boot-menu.jpg" alt="Arch Linux boot menu inside Anux">
-          <figcaption>Boot menu – Arch Linux</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="booting.jpg" alt="Arch Linux successfully booting">
-          <figcaption>Arch Linux running</figcaption>
-        </figure>
-      </div>
-    </section>
+<section id="start"><h2><span>&gt;_</span> Quick start</h2><div class="grid">
+<div class="card"><h3>1. Install</h3><p>Download the APK and allow installs from unknown sources if Android asks.</p></div>
+<div class="card"><h3>2. Get an ISO</h3><p>Save a Linux ISO to your phone. Arch Linux is a good first try.</p></div>
+<div class="card"><h3>3. Configure</h3><p>Tap ISO, select the file, start with 1 GB RAM and a 10 GB disk.</p></div>
+<div class="card"><h3>4. Boot</h3><p>Tap Boot. The first start can take a while.</p></div>
+</div></section>
 
-    <section>
-      <h2>Features</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Boot any ISO</h3>
-          <p>Load Arch, Debian, Ubuntu or other Linux ISOs directly from storage.</p>
-        </div>
-        <div class="card">
-          <h3>Configurable</h3>
-          <p>Choose RAM and disk size. Create or open qcow2 virtual disks.</p>
-        </div>
-        <div class="card">
-          <h3>Save state</h3>
-          <p>Snapshot and restore your session at any time.</p>
-        </div>
-        <div class="card">
-          <h3>Keyboard & mouse</h3>
-          <p>Full on-screen keyboard and mouse support for the guest OS.</p>
-        </div>
-        <div class="card">
-          <h3>Networking</h3>
-          <p>Wi-Fi works inside the virtual machine.</p>
-        </div>
-        <div class="card">
-          <h3>No root</h3>
-          <p>Works on regular Android devices without special privileges.</p>
-        </div>
-      </div>
-    </section>
+<section id="controls"><h2><span>&gt;_</span> Controls</h2><table>
+<tr><td>Boot</td><td>Start the virtual machine</td></tr>
+<tr><td>Stop</td><td>Shut down the VM</td></tr>
+<tr><td>Save / Load state</td><td>Snapshot or restore the session</td></tr>
+<tr><td>Keyboard</td><td>Show the virtual keyboard</td></tr>
+<tr><td>Create / Open disk</td><td>Manage virtual hard disks</td></tr>
+</table></section>
 
-    <section>
-      <h2>Quick start</h2>
-      <ol>
-        <li>Download the APK from the <a href="https://github.com/sula854746/Anux/releases">Releases</a> page</li>
-        <li>Install it (allow unknown sources if needed)</li>
-        <li>Open Anux → select a Linux ISO</li>
-        <li>Set RAM (<strong>1 GB</strong>) and disk size (<strong>10 GB</strong>)</li>
-        <li>Tap <strong>Boot</strong></li>
-      </ol>
-    </section>
+<section id="how"><h2><span>&gt;_</span> How it works</h2><div class="flow">
+<div class="card"><h3>HTML/JS interface</h3><p>Runs in an Android WebView</p></div>↓
+<div class="card"><h3>Android shell</h3><p>Package com.anux.app</p></div>↓
+<div class="card"><h3>QEMU engine</h3><p>Native libraries run the virtual machine</p></div>↓
+<div class="card"><h3>Your Linux ISO</h3><p>The guest system</p></div>
+</div></section>
 
-    <section>
-      <h2>Source & docs</h2>
-      <p>
-        <a href="https://github.com/sula854746/Anux">GitHub repository</a> ·
-        <a href="https://github.com/sula854746/Anux/blob/main/README.md">README</a> ·
-        <a href="https://github.com/sula854746/Anux/releases">All releases</a>
-      </p>
-    </section>
-
-    <footer>
-      MIT License · Built with QEMU · <a href="https://github.com/sula854746/Anux">sula854746/Anux</a>
-    </footer>
-  </div>
+<section id="faq"><h2><span>&gt;_</span> FAQ</h2>
+<details><summary>Do I need root?</summary><p>No.</p></details>
+<details><summary>The screen stays black. What now?</summary><p>Give the VM more RAM or restart the app.</p></details>
+<details><summary>Why is the first boot slow?</summary><p>The whole computer is emulated, so be patient.</p></details>
+<details><summary>What do I need?</summary><p>An Android device with enough free RAM and storage, plus a Linux ISO.</p></details>
+</section>
+</main>
+<footer>MIT License · Built with QEMU · <a href="https://github.com/sula854746/Anux">sula854746/Anux</a></footer>
+<script>
+const lines=['$ anux boot archlinux.iso','[ ok ] ISO loaded','[ ok ] RAM: 1 GB | disk: 10 GB','[ ok ] Starting QEMU...','[ ok ] Network up','','Welcome to Arch Linux!','root@archiso ~ # _'];
+const out=document.getElementById('out'),txt=lines.join('\n');
+let i=0;
+(function type(){out.textContent=txt.slice(0,++i);if(i<txt.length)setTimeout(type,28);else setTimeout(()=>{i=0;type()},5000)})();
+</script>
 </body>
 </html>
