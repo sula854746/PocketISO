@@ -1,0 +1,429 @@
+ N7B
+5Fn 
+IFQ3 
+##3Y
+C#7Y
+##3Y
+C#7Y
+##3Y
+##3Y
+#q %
+!#50
+ MB)
+ bytes  
+cont
+info status
+(none)
+,bootindex=
+,cache=writeback
+,drive=hd,bootindex=
+1,if=none,id=cd,media=cdrom,readonly=on,format=raw
+,if=none,id=hd,format=
+(,if=none,id=stick,format=raw,snapshot=on
+,server=on,wait=off
+	,tb-size=
+-accel
+-bios
+-chardev
+-cpu
+-device
+-display
+-drive
+	-incoming
+-monitor
+-nic
+-serial
+-smp
+-usb
+-vga
+-vnc
+'.*(boot|cdrom|cdemu|dvd|scsi|usb msc).*
+.img
+/proc/self/fd/
+	/storage/
+/storage/emulated/
+	127.0.0.1
+$258EAFA5-E914-47DA-95CA-C5AB0DC85B11
+<init>
+:Allow 'All files access' for Anux, come back and tap again
+Anux
+Booting with: 
+CD drive: 
+CD001
+Disk detached (file kept)
+Disk: 
+EL TORITO SPECIFICATION
+FILESYSTEM
+Failed: 
+G.qcow2
+GET /
+aHTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: 
+IMG 
+ISO 
+ISO ready (
+LD_LIBRARY_PATH
+LLLLLL
+Landroid/app/Activity;
+!Landroid/content/ContentResolver;
+Landroid/content/Context;
+Landroid/content/Intent;
+*Landroid/content/SharedPreferences$Editor;
+#Landroid/content/SharedPreferences;
+$Landroid/content/pm/ApplicationInfo;
+"Landroid/content/res/AssetManager;
+Landroid/database/Cursor;
+Landroid/net/LocalSocket;
+*Landroid/net/LocalSocketAddress$Namespace;
+ Landroid/net/LocalSocketAddress;
+Landroid/net/Uri;
+Landroid/os/Build$VERSION;
+Landroid/os/Bundle;
+Landroid/os/Environment;
+!Landroid/os/ParcelFileDescriptor;
+$Landroid/provider/DocumentsContract;
+Landroid/system/Os;
+Landroid/util/Base64;
+Landroid/view/View;
+$Landroid/webkit/JavascriptInterface;
+Landroid/webkit/ValueCallback;
+ Landroid/webkit/WebChromeClient;
+Landroid/webkit/WebSettings;
+Landroid/webkit/WebView;
+Lcom/anux/app/MainActivity$1;
+Lcom/anux/app/MainActivity$2;
+Lcom/anux/app/MainActivity$3;
+Lcom/anux/app/MainActivity$4;
+Lcom/anux/app/MainActivity$5$1;
+Lcom/anux/app/MainActivity$5;
+Lcom/anux/app/MainActivity$6;
+Lcom/anux/app/MainActivity;
+#Ldalvik/annotation/EnclosingMethod;
+Ldalvik/annotation/InnerClass;
+Ldalvik/annotation/Signature;
+Ldalvik/annotation/Throws;
+Ljava/io/BufferedInputStream;
+Ljava/io/BufferedReader;
+Ljava/io/ByteArrayOutputStream;
+Ljava/io/DataInputStream;
+Ljava/io/EOFException;
+Ljava/io/File;
+Ljava/io/FileInputStream;
+Ljava/io/FileOutputStream;
+Ljava/io/FileReader;
+Ljava/io/IOException;
+Ljava/io/InputStream;
+Ljava/io/OutputStream;
+Ljava/io/RandomAccessFile;
+Ljava/io/Reader;
+Ljava/lang/Boolean;
+Ljava/lang/CharSequence;
+Ljava/lang/Class;
+Ljava/lang/Exception;
+Ljava/lang/Object;
+Ljava/lang/Process;
+Ljava/lang/ProcessBuilder;
+Ljava/lang/Runnable;
+Ljava/lang/Runtime;
+Ljava/lang/String;
+Ljava/lang/StringBuilder;
+Ljava/lang/System;
+Ljava/lang/Thread;
+Ljava/lang/reflect/Method;
+Ljava/math/BigInteger;
+Ljava/net/InetAddress;
+Ljava/net/ServerSocket;
+Ljava/net/Socket;
+Ljava/security/MessageDigest;
+Ljava/security/SecureRandom;
+Ljava/util/ArrayList;
+Ljava/util/Arrays;
+Ljava/util/Collection;
+Ljava/util/Collections;
+Ljava/util/List
+Ljava/util/List;
+Ljava/util/Locale;
+Ljava/util/Map;
+Ljava/util/Random;
+Lorg/json/JSONObject;
+MainActivity.java
+	Monitor: 
+No file loaded. Saved choice: 
+'No file received from the picker (code 
+Nothing running
++Pick the file from the phone storage itself
+FPick the file under the phone storage itself, not a Downloads shortcut
+ROOT
+SDK_INT
+SHA-1
+Save failed, see Log
+Saving state, please wait
+Sector 17: 
+State saved
+!Still copying, wait for ISO ready
+Stop the machine first
+TMPDIR
+US-ASCII
+VIIL
+VIZL
+VLII
+VLIIL
+VLILII
+VLILL
+VLLLL
+VLLZ
+VM status:
+Working, please wait
+[Ljava/lang/Class;
+[Ljava/lang/Object;
+[Ljava/lang/String;
+[^ -~]
+0^/(mnt/user/\d+|data/media)(/emulated)?/(?=\d+/)
+_display_name
+_size
+accept
+accessFlags
+addAll
+addCategory
+addJavascriptInterface
+allFiles
+%android.intent.action.CREATE_DOCUMENT
+#android.intent.action.OPEN_DOCUMENT
+ android.intent.category.OPENABLE
+android.intent.extra.TITLE
+7android.settings.MANAGE_APP_ALL_FILES_ACCESS_PERMISSION
+anux-
+anux.state
+append
+application/octet-stream
+apply
+arch
+	arraycopy
+asList
+availableProcessors
+booleanValue
+boot
+boot(
+boot.iso
+canRead
+cdhc.0
+checkIso
+choose
+close
+%com.android.externalstorage.documents
+connect
+contains
+copyAssets
+cores
+could not save the ISO
+create
+createDisk
+delete
+destroy
+detachDisk
+digest
+	directory
+disk
+disk 
+disk.qcow2
+edit
+ehci.0
+ejectIso
+en-us
+encodeToString
+endsWith
+environment
+equals
+error: 
+error: cannot read ISO: 
+evaluateJavascript
+exists
+	exitValue
+file,id=fw,path=
+file:
+ file:///android_asset/index.html
+file=
+firmware: 
+format
+gbWanted
+getApplicationInfo
+	getAssets
+getAuthority
+	getByName
+getBytes
+getCacheDir
+getContentResolver
+getData
+getDocumentId
+getExternalStorageDirectory
+getFd
+getFilesDir
+getInputStream
+getInstance
+getInt
+getLastPathSegment
+getLocalPort
+getLong
+getMessage
+	getMethod
+getOutputStream
+getPackageName
+getPath
+getPreferences
+getRuntime
+getSettings
+	getString
+hasDisk
+hasIso
+ide-cd,drive=cd
+ide-hd
+img2
+import.tmp
+	importing
+incoming
+invoke
+isExternalStorageManager
+isNull
+$isa-debugcon,iobase=0x402,chardev=fw
+keepDisk
+length
+libqemuarm.so
+libqemuimg.so
+libqemux86.so
+line
+list
+	loadState
+loadUrl
+matches
+max,pauth-impdef=on
+media
+mkdirs
+mon.sock
+monitor
+moveToFirst
+mttcg
+multi
+name
+nameOf
+&nameserver 1.1.1.1
+nameserver 8.8.8.8
+nativeLibraryDir
+none
+7not an ISO image (still zipped, or a damaged download?)
+onActivityResult
+onCreate
+	onDestroy
+open
+openDisk
+openFileDescriptor
+openInputStream
+optBoolean
+	optString
+package:
+parse
+peek
+pick
+pipe
+popup(
+port
+primary
+proc
+putExtra
+	putString
+qcow2
+qemu
+qemu-xhci,id=usb
+qemu/edk2-aarch64-code.fd
+query
+quote
+read
+	readFully
+readInt
+readLine
+readLong
+readUnsignedByte
+readUnsignedShort
+readlink
+realFile
+redirectErrorStream
+	rejected(
+renameTo
+replace
+replaceAll
+replaceFirst
+resolv.conf
+rror
+runOnUiThread
+	saveState
+scsi-cd,drive=cd
+seabios.log
+sec-websocket-key:
+seek
+serve
+setContentView
+setDomStorageEnabled
+setFitsSystemWindows
+setJavaScriptEnabled
+setType
+setWebChromeClient
+single
+sizeOf
+sleep
+split
+start
+startActivity
+startActivityForResult
+startsWith
+status(
+stdio
+stick
+stop
+stop
+migrate "file:
+stopped(
+	substring
+tcg,thread=
+this ISO is not bootable
+#this file is too small to be an ISO
+this$0
+this$1
+toLowerCase
+toString
+token
+trim
+tunnel
+unix:
+usb-ehci,id=cdhc
+usb-ehci,id=ehci
+usb-kbd
+usb-storage,drive=cd,bus=
+usb-storage,drive=stick,bus=
+usb-tablet
+usb.0
+useMedia
+user,model=
+val$cmd
+val$d
+val$f
+val$out
+val$p
+val$s
+val$ss
+val$vi
+val$wait
+val$what
+value
+valueOf
+virt
+virtio-blk-pci
+virtio-gpu-pci
+virtio-net-pci
+virtio-scsi-pci
+vnc.sock
+waitFor
+warning: no direct path: 
+write
+ws://127.0.0.1:
+`JLN

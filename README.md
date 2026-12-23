@@ -1,49 +1,37 @@
-# Anux
+# Anux APK – Extracted Contents
 
-**Anux** is an Android application that lets you run Linux ISOs and virtual machines directly on your Android device.
+This is **not** the original Java/Kotlin source code.  
+APKs only contain **compiled** bytecode + assets.
 
-It provides a simple interface to boot Linux distributions (such as Arch Linux) with configurable RAM and disk size.
+## What is included
 
-## Features
+### UI (readable source)
+- `assets/index.html` – WebView UI layout & styles
+- `assets/app.js` – All frontend logic (keyboard, mouse, boot buttons, log viewer, settings)
 
-- Boot Linux ISOs (tested with Arch Linux 32-bit)
-- Configurable RAM (e.g. 1 GB)
-- Configurable disk size (e.g. 10 GB)
-- Create / Open disk images
-- Save / Load state
-- Virtual keyboard support
-- Runs on Android with Wi-Fi networking
+The app is a **WebView shell** that talks to native code through a JavaScript bridge named `Anux`.
 
-## Screenshots
+### Native / QEMU
+- The heavy lifting is done by **QEMU** (x86 and ARM builds) packaged as `.so` libraries.
+- BIOS / firmware files live under `assets/qemu/` inside the original APK.
 
-### Boot Menu
+### Java side (compiled only)
+- Package: `com.anux.app`
+- Main class: `com.anux.app.MainActivity`
+- `classes.dex` is only ~26 KB – most logic is in native code + the JS UI.
+- Strings extracted from the DEX are in `java-info/dex-strings.txt`
 
-![Arch Linux boot menu in Anux](screenshots/boot-menu.jpg)
+## How the app works (high level)
 
-### Booting Arch Linux
+1. Android `MainActivity` loads `assets/index.html` in a WebView.
+2. User picks ISO / disk / RAM settings in the JS UI.
+3. JS calls native methods via `Anux.*` (pick ISO, create disk, boot, etc.).
+4. Native code launches QEMU with the chosen parameters.
+5. Display is shown via a canvas / framebuffer bridge; keyboard & mouse events are sent as QEMU input events.
 
-![Arch Linux booting successfully](screenshots/booting.jpg)
+## Limitations
 
-## Download
+- Full Java source cannot be recovered perfectly from a release APK.
+- To get closer to Java source you would need a decompiler (jadx / apktool) on a desktop machine.
+- Native `.so` files are closed-source binaries (QEMU + supporting libraries).
 
-- **APK**: [`Anux-1.0.apk`](Anux-1.0.apk) (v1.0)
-
-> **Note**: The APK is ~30 MB. If it is not present in the repository root, download it from the [Releases](https://github.com/sula854746/Anux/releases) page.
-
-## How to use
-
-1. Install the APK on your Android device (enable “Install from unknown sources” if needed).
-2. Open Anux.
-3. Select an ISO (e.g. Arch Linux).
-4. Choose RAM and disk size.
-5. Tap **Boot**.
-6. Use the on-screen keyboard or a physical keyboard to interact with the Linux environment.
-
-## Requirements
-
-- Android device with sufficient free storage and RAM
-- Wi-Fi connection recommended
-
-## License
-
-This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
