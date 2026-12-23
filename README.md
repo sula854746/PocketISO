@@ -95,3 +95,7 @@ GNU GPL v2 – see [LICENSE](LICENSE)
 ---
 
 **Enjoy Linux on your phone.**
+
+## Credits
+
+Anux is powered by [QEMU](https://www.qemu.org), created by Fabrice Bellard and developed by the QEMU Project contributors. Binaries built by [Termux](https://termux.dev). See [third-party notices](THIRD_PARTY_NOTICES.md).
