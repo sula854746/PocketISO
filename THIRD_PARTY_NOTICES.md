@@ -12,4 +12,4 @@ A copy of the QEMU build recipe and patches is in third_party/termux-qemu/.
 ## Other libraries and firmware
 The APK also includes other libraries and firmware files, each under its own license and owned by its authors.
 
-Anux is not affiliated with or endorsed by the QEMU Project or Termux.
+PocketISO is not affiliated with or endorsed by the QEMU Project or Termux.

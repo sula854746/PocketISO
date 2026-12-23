@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Anux</title>
+<title>PocketISO</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <style>
   :root {
@@ -160,12 +160,12 @@
 <div id="bar"><button id="gear">&#9881;</button><button id="isoB" class="primary">ISO</button>
 <select id="ram"><option value="256">256 MB RAM</option><option value="512">512 MB RAM</option><option value="1024">1 GB RAM</option><option value="1536">1.5 GB RAM</option><option value="2048">2 GB RAM</option><option value="3072">3 GB RAM</option><option value="4096">4 GB RAM</option></select> <select id="disk"><option value="2">2 GB disk</option><option value="5">5 GB disk</option><option value="10">10 GB disk</option><option value="20">20 GB disk</option><option value="30">30 GB disk</option></select><button id="createDisk">Create disk</button><button id="openDisk">Open disk</button><button id="boot" class="primary">Boot</button>
 <button id="saveState">Save state</button><button id="loadState">Load state</button><button id="reset">Reset</button><button id="logBtn">Log</button>
-<button id="stop" class="danger">Stop</button><button id="kbd">Keyboard</button><span id="status">Anux ready</span></div>
+<button id="stop" class="danger">Stop</button><button id="kbd">Keyboard</button><span id="status">PocketISO ready</span></div>
 <div id="cfg" hidden><div id="cfgBox"><b>Settings</b><label>CPU type <select id="arch"><option value="x86">PC (32/64-bit)</option><option value="arm">ARM64</option></select></label><label>JIT cache <select id="tb"><option value="128">128 MB</option><option value="256">256 MB</option><option value="512">512 MB</option></select></label><label>WiFi (phone internet) <input type="checkbox" id="net"></label><label>Network card <select id="nic"><option value="virtio-net-pci">VirtIO (faster)</option><option value="e1000">Intel e1000</option></select></label><label>Graphics (PC) <select id="vga"><option value="std">Standard</option><option value="virtio">VirtIO</option></select></label><label>Boot first <select id="bootf"><option value="cd">CD / ISO</option><option value="disk">Hard disk</option></select></label><button id="turbo">&#9889; Turbo preset</button><button id="eject">Remove ISO</button><button id="detach">Detach disk</button><small>Applied on the next Boot.</small><button id="cClose">Done</button></div></div>
 <div id="main">
   <div id="stage">
     <div id="screen">
-      <div>Anux 1.0
+      <div>PocketISO 1.0
 1) Load ISO
 2) Create disk or Open disk
 3) Boot

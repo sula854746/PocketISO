@@ -1,8 +1,8 @@
-# Anux
+# PocketISO
 
 **Run real Linux on your Android phone.**
 
-Anux is a lightweight Android app that boots Linux ISOs (Arch, Debian, Ubuntu, Alpine, etc.) using an embedded QEMU virtual machine.  
+PocketISO is a lightweight Android app that boots Linux ISOs (Arch, Debian, Ubuntu, Alpine, etc.) using an embedded QEMU virtual machine.  
 No root required.
 
 ---
@@ -28,7 +28,7 @@ Arch Linux, Debian, Ubuntu and antiX.
 
 ## Download
 
-Get the latest APK from the **[Releases](https://github.com/sula854746/Anux/releases)** page.
+Get the latest APK from the **[Releases](https://github.com/sula854746/PocketISO/releases)** page.
 
 ---
 
@@ -37,7 +37,7 @@ Get the latest APK from the **[Releases](https://github.com/sula854746/Anux/rele
 ### 1. Install
 1. Download the APK from Releases
 2. Allow “Install from unknown sources” if asked
-3. Install and open **Anux**
+3. Install and open **PocketISO**
 
 ### 2. Get a Linux ISO
 Download any Linux ISO to your phone.  
@@ -80,7 +80,7 @@ Recommended for first try: **Arch Linux** (32-bit or 64-bit).
 
 ## Technical notes
 
-Anux is a thin Android shell + WebView UI that drives an embedded **QEMU** engine.
+PocketISO is a thin Android shell + WebView UI that drives an embedded **QEMU** engine.
 
 - Package: `com.anux.app`
 - UI is pure HTML/JS (`assets/index.html` + `assets/app.js`)
@@ -98,4 +98,4 @@ GNU GPL v2 – see [LICENSE](LICENSE)
 
 ## Credits
 
-Anux is powered by [QEMU](https://www.qemu.org), created by Fabrice Bellard and developed by the QEMU Project contributors. Binaries built by [Termux](https://termux.dev). See [third-party notices](THIRD_PARTY_NOTICES.md).
+PocketISO is powered by [QEMU](https://www.qemu.org), created by Fabrice Bellard and developed by the QEMU Project contributors. Binaries built by [Termux](https://termux.dev). See [third-party notices](THIRD_PARTY_NOTICES.md).

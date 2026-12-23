@@ -7,13 +7,13 @@ const save=()=>{try{localStorage.setItem('anux2',JSON.stringify(Object.fromEntri
 for(const k of KEYS){if(saved[k]!==undefined)$(k)[$(k).type==='checkbox'?'checked':'value']=saved[k];$(k).onchange=save}
 $('gear').onclick=()=>$('cfg').hidden=false; $('cClose').onclick=()=>$('cfg').hidden=true;
 $('turbo').onclick=()=>{$('tb').value='512';$('nic').value='virtio-net-pci';save();status('Turbo on, applies on next Boot')};
-$('eject').onclick=()=>{Anux.ejectIso();status('ISO removed')};
-$('isoB').onclick=()=>Anux.pick(1);
-$('createDisk').onclick=()=>Anux.createDisk(+$('disk').value); $('openDisk').onclick=()=>Anux.openDisk(); $('detach').onclick=()=>Anux.detachDisk();
+$('eject').onclick=()=>{PocketISO.ejectIso();status('ISO removed')};
+$('isoB').onclick=()=>PocketISO.pick(1);
+$('createDisk').onclick=()=>PocketISO.createDisk(+$('disk').value); $('openDisk').onclick=()=>PocketISO.openDisk(); $('detach').onclick=()=>PocketISO.detachDisk();
 const level=l=>/warning|\bwarn\b|\[W\]/i.test(l)?'warn':/error|fail|fatal|panic|could not|cannot|can't|not found|denied|invalid|abort|segfault|\[E\]|^(libqemu\w*\.so|qemu[\w-]*):/i.test(l)?'err':'';
 let shown=null,timer=0;
 function drawLog(){
-  const text=Anux.log(),f=$('logFilter').value,key=f+text;if(key===shown)return;shown=key;
+  const text=PocketISO.log(),f=$('logFilter').value,key=f+text;if(key===shown)return;shown=key;
   const box=$('logText'),end=box.scrollHeight-box.scrollTop-box.clientHeight<30;
   const lines=text.replace(/\x1b\[[0-9;?]*[A-Za-z]/g,'').split(/\r?\n/).filter(l=>l.trim()).map(l=>[level(l),l]);
   const n=k=>lines.filter(x=>x[0]===k).length;$('logCount').textContent=n('err')+' errors · '+n('warn')+' warnings';
@@ -60,7 +60,7 @@ async function rfb(sock){
 }
 function connect(tries){
   buf=new Uint8Array(0);wake=null;
-  const s=new WebSocket(Anux.url());s.binaryType='arraybuffer';ws=s;let got=false;
+  const s=new WebSocket(PocketISO.url());s.binaryType='arraybuffer';ws=s;let got=false;
   s.onmessage=e=>{if(ws!==s)return;got=true;feed(new Uint8Array(e.data))};
   s.onclose=()=>{if(ws===s&&!got&&tries>0)setTimeout(()=>{if(ws===s)connect(tries-1)},500);else if(ws===s&&!got)status('No picture, open Log')};
   s.onopen=()=>rfb(s);
@@ -69,12 +69,12 @@ const down=()=>{if(ws){const s=ws;ws=null;s.close()}};
 window.stopped=c=>{down();status('Machine stopped (code '+c+'), see Log')};
 function boot(state){save();down();status('Booting…');
   const c=Object.fromEntries(KEYS.map(k=>[k,val(k)]));c.boot=c.bootf;c.cores=1;if(state)c.incoming=state;
-  const err=Anux.start(JSON.stringify(c));if(err){status(err);return}
+  const err=PocketISO.start(JSON.stringify(c));if(err){status(err);return}
   status('Running · '+c.ram+' MB'+(c.net?' · WiFi on':''));connect(40)}
 $('boot').onclick=()=>boot();
-$('stop').onclick=()=>{down();Anux.stop();status('Stopped')};
-$('reset').onclick=()=>{Anux.monitor('system_reset')};
-$('saveState').onclick=()=>Anux.saveState(); $('loadState').onclick=()=>Anux.loadState();
+$('stop').onclick=()=>{down();PocketISO.stop();status('Stopped')};
+$('reset').onclick=()=>{PocketISO.monitor('system_reset')};
+$('saveState').onclick=()=>PocketISO.saveState(); $('loadState').onclick=()=>PocketISO.loadState();
 // ---- mouse ----
 let mask=0,mx=0,my=0,drag=false;
 const ptr=()=>send([5,mask,...b16(mx),...b16(my)]);
