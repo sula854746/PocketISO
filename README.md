@@ -19,14 +19,6 @@ No root required.
 
 ---
 
-## Screenshots
-
-| Boot menu | Arch Linux running |
-|-----------|--------------------|
-| ![Boot menu](docs/boot-menu.jpg) | ![Booting](docs/booting.jpg) |
-
----
-
 ## Download
 
 Get the latest APK from the **[Releases](https://github.com/sula854746/Anux/releases)** page.
