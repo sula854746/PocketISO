@@ -23,7 +23,7 @@ No root required.
 
 | Boot menu | Arch Linux running |
 |-----------|--------------------|
-| ![Boot menu](screenshots/boot-menu.jpg) | ![Booting](screenshots/booting.jpg) |
+| ![Boot menu](docs/boot-menu.jpg) | ![Booting](docs/booting.jpg) |
 
 ---
 
