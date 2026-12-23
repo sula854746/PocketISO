@@ -90,7 +90,7 @@ Anux is a thin Android shell + WebView UI that drives an embedded **QEMU** engin
 
 ## License
 
-MIT License – see [LICENSE](LICENSE)
+GNU GPL v2 – see [LICENSE](LICENSE)
 
 ---
 
