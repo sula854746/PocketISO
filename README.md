@@ -16,6 +16,7 @@ Arch Linux, Debian, Ubuntu and antiX.
 ## Features
 
 - Boot any Linux ISO from storage
+- Boots ARM64 Linux ISOs
 - Configurable RAM and virtual disk size
 - Create / open / detach qcow2 disks
 - Save & restore VM state
